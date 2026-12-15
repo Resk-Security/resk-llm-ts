@@ -388,3 +388,14 @@ TypeScript port of [Resk-LLM](https://github.com/Resk-Security/Resk-LLM) (Python
 ## License
 
 See [LICENSE](LICENSE). Research basis: [SSRN 6372438](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438) — LLM vulnerability taxonomy.
+
+---
+
+## RESK ecosystem
+
+- [resk.fr](https://resk.fr) — LLM security guides, documentation and tools
+- [ReskSafety live demo](https://demo.resk.fr)
+- [Pricing & licences](https://resk.fr/pricing.html)
+- [Public benchmark](https://resk.fr/benchmark.html) · [Case study](https://resk.fr/case-study-resksafety.html)
+
+The open-source libraries in this organization are distributed under their respective repository licences. ReskSafety, the deployable LLM firewall platform, is source-available under the RESK Software License 1.1 — see [pricing](https://resk.fr/pricing.html).
